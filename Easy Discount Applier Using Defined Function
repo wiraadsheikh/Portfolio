@@ -1,0 +1,10 @@
+def discount_amount(pp, dis):
+    return pp - dis
+
+pp = float(input("Price Per Piece: "))
+dis = float(input("Discount: "))
+final_amount = discount_amount(pp, dis)
+
+print(f"Price: {pp}")
+print(f"Discount: {dis}")
+print(final_amount)
