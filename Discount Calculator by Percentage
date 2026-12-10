@@ -1,0 +1,23 @@
+# Discount Calculation Program for a product based on quantity purchased 
+# The discount percentage applied is based on the quantity and is defind in the defined function discount function discount(quantity)
+def discount(quantity):
+    if quantity >= 100:
+        return 30
+    elif quantity >= 50:
+        return 20
+    elif quantity >= 20:
+        return 10
+    else:
+        return 0
+
+#Derive inputs for quantity and price per piece from user    
+quantity = int(input("Enter Quantity: "))
+price = float(input("Price Per Piece: "))
+
+# Define total price based on Quantity and Price per piece and the output.
+total = quantity * price
+discount_percentage = discount(quantity)
+
+# Final price after applying discount percentage to total price
+final_price= total * discount_percentage / 100
+print (f"Your Total Amount Is: {final_price}")
