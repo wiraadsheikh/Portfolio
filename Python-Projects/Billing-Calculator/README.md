@@ -4,6 +4,7 @@ A simple command-line billing application built using Python.
 
 ## Features
 - Quantity and price validation
+- Negative or invalid value prevention
 - Subtotal calculation
 - Discount handling
 - Shipping charge calculation
