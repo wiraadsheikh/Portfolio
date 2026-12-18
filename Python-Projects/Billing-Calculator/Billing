@@ -1,0 +1,56 @@
+#Quantity
+def get_int(prompt):
+    while True:
+        try:
+            number = int(input(prompt))
+        except ValueError:
+            print("Please enter a whole number.")
+        else:
+            if number >=1:
+                return number
+            else:
+                print("Quantity must be at least 1")      
+quantity = get_int("Quantity: ")
+
+#Price
+def get_float(prompt):
+    while True:
+        try:
+            number = float(input(prompt))
+        except ValueError:
+            print("Please enter a valid price")
+        else:
+            if number > 0:
+                return number
+            else:
+                print("Price cannot be 0 or Negative")
+price = get_float("Price: ")
+
+def get_amount(prompt):
+    while True:
+        try:
+            number = float(input(prompt))
+        except ValueError:
+            print("Please enter a number.")
+        else:
+            if number >= 0:
+                return number
+            print("Amount cannot be negative.")
+
+
+    
+model = input("Enter Model Name: ")         
+shipping = get_amount("Shipping: ")
+subtotal = quantity * price
+discount = get_amount("Discount: ")
+total = subtotal - discount + shipping
+buyer_name = input("Enter Buyer's Name: ")
+
+print("\n" * 55)
+print(f"---Bill for {buyer_name}----")
+print(f"{model} x {quantity}")
+print(f"Subtotal:₹{subtotal}")
+print(f"Discount:₹{discount}")
+print(f"Shipping: ₹{shipping}")
+print(f"Total Payable Amount: ₹{total}")
+print("\n" * 5)                 
