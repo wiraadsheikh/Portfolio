@@ -35,7 +35,8 @@ def get_amount(prompt):
         else:
             if number >= 0:
                 return number
-            print("Amount cannot be negative.")
+            else:
+                print("Amount cannot be negative.")
 
 
     
